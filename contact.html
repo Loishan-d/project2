@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Modern Gallery | Contact</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar md:navbar-expand">
+            <div class="container-fluid">
+
+                <a class="navbar-brand" href="index.html">
+                    The Modern Gallery
+                </a>
+
+                <button class="btn-icon navbar-toggler"
+                    type="button"
+                    data-bs-toggle="drawer"
+                    data-bs-target="#navbarMenu"
+                    aria-controls="navbarMenu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <dialog class="drawer drawer-end"
+                    tabindex="-1" id="navbarMenu">
+                    <div class="drawer-header">
+                        <h2>Menu</h2>
+                        <button class="btn-close"
+                            type="button"
+                            data-bs-dismiss="drawer"
+                            aria-label="Close">
+                        </button>
+                    </div>
+
+                    <div class="drawer-body">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link"
+                                    href="index.html">Home</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link"
+                                    href="detail.html">Details</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link active"
+                                    aria-current="page"
+                                    href="contact.html">Contact</a>
+                            </li>
+                        </ul>
+
+                        <button class="btn-solid theme-primary"
+                            id="themeButton"
+                            type="button"
+                            aria-pressed="false">
+                            Dark Mode
+                        </button>
+
+                        <span class="saved-counter">
+                            Saved: <span id="savedCount"
+                                aria-live="polite">0</span>
+                        </span>
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-header">
+            <div class="container">
+
+                <p class="section-label">GET IN TOUCH</p>
+
+                <h1>Contact the Gallery</h1>
+
+                <p>
+                    Have a question about our collection?
+                    We would love to hear from you.
+                </p>
+
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <form class="contact-form" id="contactForm">
+
+                    <h2>Send an Inquiry</h2>
+
+                    <div class="row">
+                        <div class="md:col-6">
+                            <div class="form-group">
+
+                                <label for="firstName">
+                                    First Name
+                                </label>
+
+                                <input class="form-control"
+                                    type="text"
+                                    id="firstName"
+                                    name="firstName"
+                                    required>
+
+                            </div>
+                        </div>
+
+                        <div class="md:col-6">
+                            <div class="form-group">
+
+                                <label for="lastName">
+                                    Last Name
+                                </label>
+
+                                <input class="form-control"
+                                    type="text"
+                                    id="lastName"
+                                    name="lastName"
+                                    required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+
+                        <input class="form-control"
+                            type="email"
+                            id="email"
+                            name="email"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="topic">Topic</label>
+
+                        <select class="form-select"
+                            id="topic"
+                            name="topic"
+                            required>
+
+                            <option value="">Select a topic</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="artwork">Artwork Information</option>
+                            <option value="collection">Gallery Collection</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+
+                        <textarea class="form-control"
+                            id="message"
+                            name="message"
+                            rows="6"
+                            maxlength="500"
+                            aria-describedby="characterCounter"
+                            placeholder="Write your message here..."
+                            required></textarea>
+
+                        <p id="characterCounter"
+                            class="character-counter">
+                            0 / 500 characters
+                        </p>
+                    </div>
+
+                    <div class="consent-group">
+                        <input type="checkbox"
+                            id="consent"
+                            name="consent"
+                            required>
+
+                        <label for="consent">
+                            I agree to share my information
+                            for this inquiry.
+                        </label>
+                    </div>
+
+                    <button class="btn-solid theme-primary send-button"
+                        type="submit">
+                        Send Message
+                    </button>
+
+                    <p id="formMessage" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div>
+            <h2>The Modern Gallery</h2>
+            <p>
+                An educational digital art collection.
+            </p>
+        </div>
+
+        <div>
+            <p>© 2026 The Modern Gallery</p>
+        </div>
+    </footer>
+
+</body>
+</html>

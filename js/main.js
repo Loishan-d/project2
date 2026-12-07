@@ -117,5 +117,39 @@ if (readMoreButton && extraText) {
     readMoreButton.addEventListener("click", toggleReadMore);
 }
 
+const message = document.querySelector("#message");
+const characterCounter = document.querySelector("#characterCounter");
+
+function updateCharacterCounter() {
+
+    const characterCount = message.value.length;
+    characterCounter.textContent =
+        characterCount + " / 500 characters";
+}
+
+if (message && characterCounter) {
+    message.addEventListener("input", updateCharacterCounter);
+}
+
+const contactForm = document.querySelector("#contactForm");
+const formMessage = document.querySelector("#formMessage");
+
+function submitForm(event) {
+
+    event.preventDefault();
+    
+    formMessage.textContent =
+        "Thank you! This is a demo form. No message was sent.";
+
+    contactForm.reset();
+
+    updateCharacterCounter();
+}
+
+if (contactForm && formMessage) {
+    contactForm.addEventListener("submit", submitForm);
+}
+
+
 
 
