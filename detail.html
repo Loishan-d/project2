@@ -30,11 +30,13 @@
                     aria-expanded="false"
                     aria-label="Toggle navigation">
 
-                    <span class="navbar-toggler-icon"></span>
+                    <span class="navbar-toggler-icon"
+                    aria-hidden="true"></span>
                 </button>
 
                 <dialog class="drawer drawer-end"
-                    tabindex="-1" id="navbarMenu">
+                    tabindex="-1" id="navbarMenu"
+                    aria-label="Navigation Menu">
                     <div class="drawer-header">
                         <h2>Menu</h2>
                         <button class="btn-close"
@@ -136,34 +138,45 @@
                             aria-controls="extraText">
                             Read More
                         </button>
-
+                        
                         <section class="artwork-faq">
                             <h2>Frequently Asked Questions</h2>
-
-                            <details>
-                                <summary>What is abstract art?</summary>
-                                <p>
-                                    Abstract art uses shapes, colours
-                                    and lines rather than focusing
-                                    on realistic images.
-                                </p>
-                            </details>
-
-                            <details>
-                                <summary>Who created this artwork?</summary>
-                                <p>
-                                    The artwork was created by
-                                    Wassily Kandinsky.
-                                </p>
-                            </details>
-
-                            <details>
-                                <summary>When was it created?</summary>
-                                <p>
-                                    Composition VIII was created
-                                    in 1923.
-                                </p>
-                            </details>
+                            <div class="accordion">
+                                <details class="accordion-item">
+                                    <summary class="accordion-header">
+                                        What is abstract art?
+                                    </summary>
+                                    
+                                    <div class="accordion-body">
+                                        <p>
+                                            Abstract art uses shapes, colours
+                                            and lines rather than focusing on realistic images.
+                                        </p>
+                                    </div>
+                                </details>
+                                
+                                <details class="accordion-item">
+                                    <summary class="accordion-header">
+                                        Who created this artwork?
+                                    </summary>
+                                    <div class="accordion-body">
+                                        <p>
+                                            The artwork was created by
+                                            Wassily Kandinsky.
+                                        </p>
+                                    </div>
+                                </details>
+                                
+                                <details class="accordion-item">
+                                    <summary class="accordion-header">
+                                        When was it created?
+                                    </summary>
+                                    
+                                    <div class="accordion-body">
+                                        <p>Composition VIII was created in 1923.</p>
+                                    </div>
+                                </details>
+                            </div>
                         </section>
                     </div>
 

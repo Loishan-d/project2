@@ -82,6 +82,7 @@ for (let button of saveButtons) {
             button.classList.remove("btn-outline");
             button.classList.add("btn-solid");
             button.setAttribute("aria-pressed", "true");
+
             saved++;
 
         } else {
@@ -89,9 +90,9 @@ for (let button of saveButtons) {
             button.classList.remove("btn-solid");
             button.classList.add("btn-outline");
             button.setAttribute("aria-pressed", "false");
+
             saved--;
         }
-
         savedCount.textContent = saved;
     });
 }
@@ -123,6 +124,7 @@ const characterCounter = document.querySelector("#characterCounter");
 function updateCharacterCounter() {
 
     const characterCount = message.value.length;
+
     characterCounter.textContent =
         characterCount + " / 500 characters";
 }
@@ -137,7 +139,7 @@ const formMessage = document.querySelector("#formMessage");
 function submitForm(event) {
 
     event.preventDefault();
-    
+
     formMessage.textContent =
         "Thank you! This is a demo form. No message was sent.";
 
@@ -146,10 +148,6 @@ function submitForm(event) {
     updateCharacterCounter();
 }
 
-if (contactForm && formMessage) {
+if (contactForm && formMessage && message && characterCounter) {
     contactForm.addEventListener("submit", submitForm);
 }
-
-
-
-
