@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Modern Gallery | Details</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar md:navbar-expand">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    The Modern Gallery
+                </a>
+
+                <button class="btn-icon navbar-toggler"
+                    type="button"
+                    data-bs-toggle="drawer"
+                    data-bs-target="#navbarMenu"
+                    aria-controls="navbarMenu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <dialog class="drawer drawer-end"
+                    tabindex="-1" id="navbarMenu">
+                    <div class="drawer-header">
+                        <h2>Menu</h2>
+                        <button class="btn-close"
+                            type="button"
+                            data-bs-dismiss="drawer"
+                            aria-label="Close">
+                        </button>
+                    </div>
+
+                    <div class="drawer-body">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link"
+                                    href="index.html">Home</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link active"
+                                    aria-current="page"
+                                    href="detail.html">Details</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link"
+                                    href="contact.html">Contact</a>
+                            </li>
+                        </ul>
+
+                        <button class="btn-solid theme-primary"
+                            id="themeButton"
+                            type="button"
+                            aria-pressed="false">
+                            Dark Mode
+                        </button>
+
+                        <span class="saved-counter">
+                            Saved: <span id="savedCount"
+                                aria-live="polite">0</span>
+                        </span>
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="detail-header">
+            <div class="container">
+                <p class="section-label">
+                    FEATURED ARTWORK
+                </p>
+                <h1>Composition VIII</h1>
+                <p class="lead">
+                    Wassily Kandinsky, 1923
+                </p>
+            </div>
+        </section>
+
+        <section class="detail-content">
+            <div class="container">
+                <div class="row">
+                    <div class="md:col-8">
+                        <img class="detail-image"
+                            src="images/image2.jpeg"
+                            alt="Composition VIII by Wassily Kandinsky">
+
+                        <p class="image-caption">
+                            Wassily Kandinsky, Composition VIII, 1923
+                        </p>
+                        <h2>About the Artwork</h2>
+                        <p>
+                            Composition VIII is an abstract painting
+                            by Wassily Kandinsky. The painting uses
+                            circles, lines and geometric shapes
+                            to create a sense of movement.
+                        </p>
+                        <p>
+                            Kandinsky uses colour and form instead
+                            of realistic objects to express his ideas.
+                        </p>
+                        <div id="extraText" hidden>
+                            <p>
+                                Different shapes are placed across
+                                the canvas. Some shapes overlap,
+                                while others are separated by
+                                empty spaces.
+                            </p>
+                            <p>
+                                The contrast between straight lines
+                                and circles creates a sense of
+                                rhythm and balance.
+                            </p>
+                        </div>
+
+                        <button class="btn-solid theme-primary"
+                            id="readMoreButton"
+                            type="button"
+                            aria-expanded="false"
+                            aria-controls="extraText">
+                            Read More
+                        </button>
+
+                        <section class="artwork-faq">
+                            <h2>Frequently Asked Questions</h2>
+
+                            <details>
+                                <summary>What is abstract art?</summary>
+                                <p>
+                                    Abstract art uses shapes, colours
+                                    and lines rather than focusing
+                                    on realistic images.
+                                </p>
+                            </details>
+
+                            <details>
+                                <summary>Who created this artwork?</summary>
+                                <p>
+                                    The artwork was created by
+                                    Wassily Kandinsky.
+                                </p>
+                            </details>
+
+                            <details>
+                                <summary>When was it created?</summary>
+                                <p>
+                                    Composition VIII was created
+                                    in 1923.
+                                </p>
+                            </details>
+                        </section>
+                    </div>
+
+                    <aside class="md:col-4">
+                        <div class="artwork-info">
+
+                            <h2>Artwork Information</h2>
+
+                            <dl>
+                                <dt>Artist</dt>
+                                <dd>Wassily Kandinsky</dd>
+
+                                <dt>Year</dt>
+                                <dd>1923</dd>
+
+                                <dt>Movement</dt>
+                                <dd>Abstract Art</dd>
+
+                                <dt>Medium</dt>
+                                <dd>Oil on canvas</dd>
+
+                                <dt>Collection</dt>
+                                <dd>Solomon R. Guggenheim Museum</dd>
+
+                                <dt>Location</dt>
+                                <dd>New York, United States</dd>
+                            </dl>
+
+                            <h2>Visual Elements</h2>
+
+                            <div class="visual-grid">
+                                <div class="visual-item">
+                                    Colour
+                                </div>
+
+                                <div class="visual-item">
+                                    Shape
+                                </div>
+
+                                <div class="visual-item">
+                                    Line
+                                </div>
+
+                                <div class="visual-item">
+                                    Balance
+                                </div>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div>
+            <h2>The Modern Gallery</h2>
+            <p>
+                An educational digital art collection.
+            </p>
+        </div>
+
+        <div>
+            <p>© 2026 The Modern Gallery</p>
+        </div>
+
+    </footer>
+</body>
+
+</html>

@@ -96,4 +96,26 @@ for (let button of saveButtons) {
     });
 }
 
+const readMoreButton = document.querySelector("#readMoreButton");
+const extraText = document.querySelector("#extraText");
+
+function toggleReadMore() {
+
+    if (extraText.hidden === true) {
+        extraText.hidden = false;
+        readMoreButton.textContent = "Show Less";
+        readMoreButton.setAttribute("aria-expanded", "true");
+
+    } else {
+        extraText.hidden = true;
+        readMoreButton.textContent = "Read More";
+        readMoreButton.setAttribute("aria-expanded", "false");
+    }
+}
+
+if (readMoreButton && extraText) {
+    readMoreButton.addEventListener("click", toggleReadMore);
+}
+
+
 

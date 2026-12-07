@@ -206,6 +206,124 @@ p {
 }
 
 
+.detail-header {
+    padding: 50px 0 25px;
+}
+
+.detail-header h1 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.detail-content {
+    padding: 25px 0 60px;
+}
+
+.detail-image {
+    width: 100%;
+    height: 500px;
+    object-fit: contain;
+}
+
+.detail-content h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.detail-content p {
+    line-height: 1.8;
+}
+
+
+.artwork-info {
+    background-color: var(--gallery-surface);
+    border: 1px solid var(--gallery-border);
+    border-radius: var(--gallery-radius);
+    padding: 25px;
+}
+
+.artwork-info h2 {
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+.artwork-info dt {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.artwork-info dd {
+    margin-left: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--gallery-border);
+}
+
+
+.visual-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.visual-item {
+    background-color: var(--gallery-background);
+    border: 1px solid var(--gallery-border);
+    padding: 20px 10px;
+    text-align: center;
+}
+
+
+.artwork-faq {
+    margin-top: 40px;
+}
+
+.artwork-faq details {
+    background-color: var(--gallery-surface);
+    border: 1px solid var(--gallery-border);
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+.artwork-faq summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.artwork-faq details p {
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+
+@media (max-width: 768px) {
+
+    .detail-header {
+        padding: 30px 0 15px;
+        text-align: center;
+    }
+
+    .detail-header h1 {
+        font-size: 35px;
+    }
+
+    .detail-image {
+        height: 300px;
+    }
+
+    .detail-content h2 {
+        font-size: 25px;
+    }
+
+    .artwork-info {
+        margin-top: 30px;
+    }
+}
+
+
+
 button:focus-visible,
 a:focus-visible {
     outline: 2px solid var(--gallery-accent);
