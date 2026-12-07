@@ -1,8 +1,6 @@
 
 const artworkList = document.querySelector("#artworkList");
 
-// Display artwork cards
-
 function renderArtworks() {
 
     for (let artwork of artworks) {
@@ -47,3 +45,55 @@ function renderArtworks() {
 if (artworkList) {
     renderArtworks();
 }
+
+const themeButton = document.querySelector("#themeButton");
+
+function toggleTheme() {
+
+    const currentTheme =
+        document.documentElement.getAttribute("data-bs-theme");
+
+    if (currentTheme === "light") {
+        document.documentElement.setAttribute("data-bs-theme", "dark");
+        themeButton.textContent = "Light Mode";
+        themeButton.setAttribute("aria-pressed", "true");
+
+    } else {
+        document.documentElement.setAttribute("data-bs-theme", "light");
+        themeButton.textContent = "Dark Mode";
+        themeButton.setAttribute("aria-pressed", "false");
+    }
+}
+
+if (themeButton) {
+    themeButton.addEventListener("click", toggleTheme);
+}
+
+const saveButtons = document.querySelectorAll(".save-button");
+const savedCount = document.querySelector("#savedCount");
+
+let saved = 0;
+
+for (let button of saveButtons) {
+    button.addEventListener("click", function () {
+
+        if (button.textContent.trim() === "Save") {
+            button.textContent = "Saved";
+            button.classList.remove("btn-outline");
+            button.classList.add("btn-solid");
+            button.setAttribute("aria-pressed", "true");
+            saved++;
+
+        } else {
+            button.textContent = "Save";
+            button.classList.remove("btn-solid");
+            button.classList.add("btn-outline");
+            button.setAttribute("aria-pressed", "false");
+            saved--;
+        }
+
+        savedCount.textContent = saved;
+    });
+}
+
+
