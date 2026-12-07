@@ -87,29 +87,40 @@ p {
     margin-bottom: 15px;
 }
 
+#artworkList {
+    margin-top: 30px;
+}
+
 .artwork-card {
     background-color: var(--gallery-surface);
     border: 1px solid var(--gallery-border);
     border-radius: var(--gallery-radius);
     padding: 15px;
     margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
 
 .artwork-image {
     width: 100%;
     height: 220px;
     object-fit: contain;
+    margin-bottom: 20px;
 }
 
 .artwork-card h3 {
     font-size: 22px;
     margin: 15px 0;
+    margin-top: 5px;
+    margin-bottom: 10px;
 }
 
 .artwork-category {
     color: var(--gallery-primary);
     font-size: 12px;
     text-transform: uppercase;
+    margin-bottom: 5px;
 }
 
 .artwork-artist {
@@ -119,6 +130,12 @@ p {
 .card-buttons {
     display: flex;
     gap: 10px;
+    margin-top: auto;
+    padding-top: 15px;
+}
+
+.artwork-column {
+    padding-bottom: 25px;
 }
 
 
@@ -144,6 +161,8 @@ p {
     --gallery-primary: #a6c8e8;
     --gallery-border: #444444;
 }
+
+
 
 
 @media (max-width: 768px) {
